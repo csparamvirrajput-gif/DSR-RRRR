@@ -1,0 +1,6 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'>
+  <circle cx='18' cy='18' r='14' fill='#e8eef9'/>
+  <path d='M4 18h28M18 4v28' stroke='#cfe0fb' stroke-width='2'/>
+  <ellipse cx='18' cy='18' rx='9' ry='14' fill='none' stroke='#bfd1f7' stroke-width='2'/>
+  <ellipse cx='18' cy='18' rx='14' ry='9' fill='none' stroke='#bfd1f7' stroke-width='2'/>
+</svg>

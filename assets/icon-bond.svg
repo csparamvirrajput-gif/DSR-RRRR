@@ -1,0 +1,7 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'>
+  <rect x='5' y='7' width='26' height='22' rx='5' fill='#e8eef9'/>
+  <rect x='8' y='10' width='20' height='4' rx='2' fill='#dfe8fc'/>
+  <rect x='8' y='16' width='12' height='3' rx='2' fill='#bfd1f7'/>
+  <circle cx='26' cy='20' r='4' fill='#3564f8'/>
+  <text x='26' y='22' text-anchor='middle' font-family='system-ui,Arial' font-size='6' fill='#fff'>₹</text>
+</svg>
